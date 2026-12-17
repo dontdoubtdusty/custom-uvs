@@ -1,7 +1,7 @@
 {
   "name": "uvs-card-creator",
   "private": true,
-  "version": "0.0.1",
+  "version": "0.3.0",
   "description": "Make your own custom cards in the style of the UniVersus card game.",
   "type": "module",
   "scripts": {
